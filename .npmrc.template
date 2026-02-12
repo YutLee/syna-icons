@@ -1,0 +1,9 @@
+# .npmrc.template
+# Copy to .npmrc or provide equivalent via CI secrets.
+# Replace <REGISTRY_URL_HOST> with the host portion (e.g. npm.pkg.github.com)
+registry=https://registry.example.com/
+//<REGISTRY_URL_HOST>/:_authToken=${NPM_TOKEN}
+
+# Example for GitHub Packages (do NOT commit your token):
+# registry=https://npm.pkg.github.com/
+# //npm.pkg.github.com/:_authToken=${NPM_TOKEN}
