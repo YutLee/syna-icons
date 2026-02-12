@@ -9,10 +9,15 @@ export type IconProps = React.SVGProps<SVGSVGElement> & {
 export const createIcon = (
   name: string,
   svgChildren: React.ReactNode,
-  defaultViewBox = '0 0 24 24'
+  defaultViewBox = '0 0 24 24',
 ) => {
   const Icon = React.forwardRef<SVGSVGElement, IconProps>((props, ref) => {
-    const { size = 24, color = 'currentColor', strokeWidth = 2, ...rest } = props;
+    const {
+      size = 24,
+      color = 'currentColor',
+      strokeWidth = 2,
+      ...rest
+    } = props;
     return (
       <svg
         ref={ref}

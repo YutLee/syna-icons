@@ -12,12 +12,12 @@ module.exports = {
   external: ['react', 'react-dom', 'react/jsx-runtime'],
   output: [
     { file: pkg.main, format: 'cjs', exports: 'named' },
-    { file: pkg.module, format: 'es' }
+    { file: pkg.module, format: 'es' },
   ],
   plugins: [
     resolve({ extensions: ['.js', '.jsx', '.ts', '.tsx'] }),
     commonjs(),
     typescript({ tsconfig: './tsconfig.json' }),
-    terser()
-  ]
+    terser(),
+  ],
 };
